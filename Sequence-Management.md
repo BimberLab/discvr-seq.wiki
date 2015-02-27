@@ -23,7 +23,7 @@ The next form has many sections, but is fairly straightforward. In the top secti
 
 The most important step if the section where you enter sample information. The general idea is that we need to capture the relevant sample attributes, such as subject name, sample type, sequencing platform, etc. Most of these are optional, but any information you enter now many help you search and identify these data later. You can edit these after the fact as well. Note: if your data are paired-end, we expect 2 files per readset. If the data are not paired, we expect only a single file per readset. 
 
-![](https://raw.githubusercontent.com/bbimber/discvr-seq/master/docs/import6.jpg)
+![](https://raw.githubusercontent.com/bbimber/discvr-seq/master/docs/readGroups.png)
 
 After you are done with your samples, click 'Import Data' to import. During import, the system will normalize your sequence files. This means it that while you could import multiple sequence formats, all imported data will be converted to FASTQ (standard encoding) and compressed to save space. Most next-gen sequence will already be in FASTQ format, but this step is can be helpful so downstream analyses do not need to bother with format conversions. Once complete, your new readsets will appear on the summary: 
 
