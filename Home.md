@@ -5,15 +5,15 @@ The core of DISCVR-Seq is the SequenceAnalysis module, and the BLAST and JBrowse
 
 The primary features are:
 
-- Management of raw data, metadata and outputs
+- [Management of raw data, metadata and outputs](https://github.com/bbimber/discvr-seq/wiki/Sequence-Management)
 
-- Analysis of data, leveraging LabKey Server's pipeline to provide background processing, a job queue and optional remote processing on dedicated servers
+- [Analysis of data, leveraging LabKey Server's pipeline to provide background processing, a job queue and optional remote processing on dedicated servers](https://github.com/bbimber/discvr-seq/wiki/Sequence-Analysis)
 
-- Management and versioning of reference genomes, tracks and non-published reference sequence data
+- [Management and versioning of reference genomes, tracks and non-published reference sequence data](https://github.com/bbimber/discvr-seq/wiki/Reference-Genomes-and-Tracks)
 
-- Integration with BLAST
+- [Integration with BLAST](https://github.com/bbimber/discvr-seq/wiki/BLAST-Integration)
 
-- Integration with the JBrowse Genome Browser
+- [Integration with the JBrowse Genome Browser](https://github.com/bbimber/discvr-seq/wiki/JBrowse-Genome-Browser-Integration)
 
 ### How Does This Compare To Galaxy?
 
