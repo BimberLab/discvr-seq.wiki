@@ -30,7 +30,7 @@ The most important step if the section where you enter sample information. The g
 
 Note: if you have many samples, you can hit 'Bulk Edit' to change rows in bulk.  As an example, it is common to bulk edit to set the platform to ILLUMINA or similar.  You can also use the 'Apply Metadata from Spreadsheet' button for large imports.  If you use this option, the system will let you download an excel file with one row per sample.  You can fill out the fields and then cut/paste the information back into the system.
 
-![](https://raw.githubusercontent.com/bbimber/discvr-seq/master/docs/import6b.png)
+![](https://raw.githubusercontent.com/bbimber/discvr-seq/master/docs/import6b.jpg)
 
 After you are done with your samples, click 'Import Data' to import. During import, the system will normalize your sequence files. This means it that while you could import multiple sequence formats, all imported data will be converted to FASTQ (standard encoding) and compressed to save space. Most next-gen sequence will already be in FASTQ format, but this step is can be helpful so downstream analyses do not need to bother with format conversions. Once complete, your new readsets will appear on the summary: 
 
