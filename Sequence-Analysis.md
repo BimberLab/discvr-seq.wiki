@@ -1,1 +1,15 @@
-More detail coming soon
+If you have configured your server for running pipeline jobs, this module can be used to directly run sequence analyses.  The primary benefits we believe this provides are:
+
+* Allows non-bioinformaticians to perform many tasks
+* Consistent, reproducible, yet flexible analyses
+* Distribution of load (i.e. send jobs to a remote pipeline server or cluster)
+* Automatic tracking of data provenance (i.e. what tools/commands were used to produce a file)
+* All analyses are tightly linked to the raw data and samples.  This is in contrast to having a collection of files sitting somewhere on your lab's file store or post-doc's computer.
+
+These instructions describe the features of the module and how to use it once installed.  Because installing the analysis capabilities are tightly linked with the core LabKey Server data pipeline, please refer to the LabKey Server docs or post a question on the [LabKey forum](https://www.labkey.org/announcements/home/Developer/Forum/list.view?).  The authors of DISCVR monitor those forums and will reply to questions.  If you have questions about developing new tools that integrate with this module, please also use the forum as a start point.
+
+To analyze your data, the reads must first be imported into the system.  [Follow these instructions if you have not already done so](https://github.com/bbimber/discvr-seq/wiki/Sequence-Management).  Once imported, click the 'Readsets' link on the DISCVR-Seq front page:
+
+![](https://raw.githubusercontent.com/bbimber/discvr-seq/master/docs/analysis1.png)
+
+This will load a list of the imported sequence data.  You can filter this grid to find the sample(s) you want to analyze.  Once you find your samples, check the boxes next to them.  Next, click the 'More Actions' button and hit 'Align/Analyze Data'.  From here, you will be prompted to either create a new workbook or save these analyses in a new workbook.  
