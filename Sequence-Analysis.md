@@ -12,4 +12,23 @@ To analyze your data, the reads must first be imported into the system.  [Follow
 
 ![](https://raw.githubusercontent.com/bbimber/discvr-seq/master/docs/analysis1.png)
 
-This will load a list of the imported sequence data.  You can filter this grid to find the sample(s) you want to analyze.  Once you find your samples, check the boxes next to them.  Next, click the 'More Actions' button and hit 'Align/Analyze Data'.  From here, you will be prompted to either create a new workbook or save these analyses in a new workbook.  
+This will load a list of the imported sequence data.  You can filter this grid to find the sample(s) you want to analyze.  Once you find your samples, check the boxes next to them.  Next, click the 'More Actions' button and hit 'Align/Analyze Data'.  
+
+![](https://raw.githubusercontent.com/bbimber/discvr-seq/master/docs/analysis2.png)
+
+From here, you will be prompted to either create a new workbook or save these analyses in a new workbook.  The workbook is similar to a subfolder, and allows you to group your analyses together.  Choose one of these.  Now the main analysis page will load.  The first prompt will ask you whether you want to repeat a saved analysis or make a new one.  If this is your first time here, you will not have any saved analyses.  However, as you use this module more we expect this will be the most common place you start.
+
+![](https://raw.githubusercontent.com/bbimber/discvr-seq/master/docs/analysis3.png)
+
+For this example, hit cancel to close that window and we will choose option individually.  The first two sections should resemble the import page.  You can choose a run name/description, and you will see a summary of the files you selected.  For each file, you can open a FASTQC report, which gives QC information.
+
+![](https://raw.githubusercontent.com/bbimber/discvr-seq/master/docs/analysis4.png)
+
+Next, you can walk through the sections where you choose the tools to run.  The first choices are for FASTQ pre-processing, which includes tools for quality trimming, downsampling of reads, etc.  To add a tool, hit the 'Add Step' button, then look over the available tools.  Click 'description' for more detail, or 'add' to add it.  You will choose parameters later.  Once you have added your tools, click 'Done'.  
+
+![](https://raw.githubusercontent.com/bbimber/discvr-seq/master/docs/analysis5.png)
+
+After you hit done, the tools you selected will be visible in that section.  You can enter any parameters for that tool.  Note: if you hover over the question marks, you will usually get more information about that parameter.  The tools will execute in the order listed, and you can move them up/down as needed using the 'move up' and 'move down' links.
+
+![](https://raw.githubusercontent.com/bbimber/discvr-seq/master/docs/analysis6.png)
+
