@@ -32,3 +32,18 @@ After you hit done, the tools you selected will be visible in that section.  You
 
 ![](https://raw.githubusercontent.com/bbimber/discvr-seq/master/docs/analysis6.png)
 
+You can apply this same idea to the remaining sections.  Next, you can pick the aligner and reference genome to align against.  Creating/managing reference genomes is described separately.  Many aligners are supported, and all are configured to produce a BAM file on completion.  You can select tools to further process this BAM (like Picard tool's MarkDuplicates or similar).  
+
+![](https://raw.githubusercontent.com/bbimber/discvr-seq/master/docs/analysis7.png)
+
+The final section is simply called 'analyses'.  We tend to find that all the steps before this point are very generalized, and common to virtually all sequence pipelines.  However, most pipelines include some final or otherwise custom step that take the alignment and calculates something (usually the information you are most interested in seeing).  Are experience is that often these change frequently within a lab as well, meaning it is difficult to support them in a generalized pipeline.  Some analyses are included with this module (primarily driven by the research of the authors), and it is possible to add custom analyses to support your group.  Even if running a pipeline through this system only goes as far as alignment and BAM processing, there is still considerable value.  These steps are usually the most computationally intensive, and will run the in background.  The system will produce easily accessible files, and your scripts can perform custom analyses against them.  
+
+Once ready, hit the 'Start Analysis' button to run the pipeline.  This will run in the background, so you can walk away and/or check progress until complete.  To find the outputs, click the 'sequence analyses' link on the main page of the sequence module.  This will load a grid like below:
+
+![](https://raw.githubusercontent.com/bbimber/discvr-seq/master/docs/analysis8.png)
+
+This is a record of all analyses performed.  Each connects back to the specific reference genome, readset (raw data), sample, etc.  If you click on the Run Id column, you can load a graph of the run, showing all steps performed:
+
+![](https://raw.githubusercontent.com/bbimber/discvr-seq/master/docs/analysis9.png)
+
+All files are easily downloadable.  If you click on the alignment file name you can drill down to see the filepath (for example, if you want to script against it).  You can also use customize view to add a column showing fliepath, making it easier to operate on bulk sets of files.
